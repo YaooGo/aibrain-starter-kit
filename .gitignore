@@ -1,0 +1,33 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+**/._*
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Local user configuration
+vault-template/config/USER_PROFILE.md
+vault-template/config/LOCAL_PATHS.md
+vault-template/.obsidian/
+.env
+.env.*
+!.env.example
+
+# Secrets and private exports
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.db
+*.sqlite
+*.log
+
+# Temporary verification output
+.tmp/
+.test-vault/
+coverage/

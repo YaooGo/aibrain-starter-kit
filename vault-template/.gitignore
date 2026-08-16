@@ -1,0 +1,26 @@
+# Private local configuration
+config/USER_PROFILE.md
+config/LOCAL_PATHS.md
+
+# Obsidian creates machine- and plugin-specific state here.
+.obsidian/
+
+# Private or generated content
+raw/archive/
+*.log
+*.db
+*.sqlite
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+.env
+.env.*
+!.env.example
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+**/._*
